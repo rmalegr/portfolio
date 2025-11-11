@@ -2,6 +2,7 @@
 
 import {
   SidebarContent,
+  SidebarFooter,
   SidebarHeader,
   SidebarMenu,
   SidebarMenuButton,
@@ -10,6 +11,7 @@ import {
 import { Logo } from '@/components/logo';
 import { navLinks } from '@/lib/data';
 import { usePathname } from 'next/navigation';
+import { ThemeToggle } from '../theme-toggle';
 
 export function SidebarNav() {
   const pathname = usePathname();
@@ -41,6 +43,9 @@ export function SidebarNav() {
           ))}
         </SidebarMenu>
       </SidebarContent>
+      <SidebarFooter>
+        <ThemeToggle />
+      </SidebarFooter>
     </>
   );
 }
